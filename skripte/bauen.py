@@ -34,7 +34,7 @@ def seite(kurs, titel, inhalt, body_attr="", breit=False, sidebar=True):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(titel)} – {esc(kurs.titel)}</title>
 <link rel="stylesheet" href="assets/css/style.css">
-<link rel="stylesheet" href="assets/css/kurs.css">
+{'<link rel="stylesheet" href="assets/css/design-bbz.css">' + chr(10) if kurs.k.get("design") == "bbz" else ''}<link rel="stylesheet" href="assets/css/kurs.css">
 <script src="assets/js/kurs.js"></script>
 {'<script src="assets/js/zugang.js"></script>' + chr(10) if kurs.k.get("zugang") else ''}<script src="assets/js/medien.js" defer></script>
 <script src="assets/js/app.js" defer></script>

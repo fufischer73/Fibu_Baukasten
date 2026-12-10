@@ -1,0 +1,102 @@
+/* BBZ-Design (kurs.yaml: design: bbz). Farben aus dem Logo des BBZ Rendsburg-Eckernförde:
+   Blau #3A75BA, Rot #E52927, Schwarz. Schrift: Inter (SIL Open Font License, siehe assets/fonts/).
+   Überschreibt nur die Farb- und Schriftvariablen aus style.css, das Layout bleibt gleich. */
+
+@font-face {
+  font-family: "Inter"; font-style: normal; font-display: swap; font-weight: 100 900;
+  src: url(../fonts/inter-latin-wght-normal.woff2) format("woff2-variations");
+}
+@font-face {
+  font-family: "Inter"; font-style: italic; font-display: swap; font-weight: 100 900;
+  src: url(../fonts/inter-latin-wght-italic.woff2) format("woff2-variations");
+}
+
+:root {
+  --bbz-blau: #3a75ba;
+  --bbz-blau-dunkel: #2b5a96;
+  --bbz-rot: #e52927;
+  --bg: #f3f6fa;
+  --surface: #ffffff;
+  --surface-2: #e7eef7;
+  --text: #15191f;
+  --deep: #0b0e12;
+  --muted: #55606d;
+  --border: #d3dce8;
+  --accent: #2f65a8;            /* Links und Buttons: BBZ-Blau, etwas dunkler für guten Kontrast mit weißer Schrift */
+  --accent-soft: #e1ecf8;
+  /* Stufen: Blau, Rot, Schwarzblau, Blau hell, Grau */
+  --lv-1: #3a75ba; --lv-1-soft: #e1ecf8;
+  --lv-2: #c8221f; --lv-2-soft: #fbe5e4;
+  --lv-3: #26303c; --lv-3-soft: #e4e8ee;
+  --lv-4: #2b5a96; --lv-4-soft: #dbe6f4;
+  --lv-5: #6a7684; --lv-5-soft: #e9edf2;
+  --ok: #2f7a4a; --ok-soft: #e1f0e6;
+  --warn: #7d5e08; --warn-soft: #fbf0d2;
+  --bad: #c8221f; --bad-soft: #fbe5e4;
+  --v-1: #3a75ba; --v-2: #c8221f; --v-3: #26303c;
+  --hl: #e52927;
+  --radius: 10px;
+  --font: "Inter", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --font-head: "Inter", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0e1218;
+    --surface: #161c25;
+    --surface-2: #1f2733;
+    --text: #e8edf3;
+    --deep: #ffffff;
+    --muted: #a3afbd;
+    --border: #2b3544;
+    --accent: #7fb0ea;
+    --accent-soft: #1b2b40;
+    --lv-1: #7fb0ea; --lv-1-soft: #1b2b40;
+    --lv-2: #ff8a85; --lv-2-soft: #3d1f1f;
+    --lv-3: #c6cfdb; --lv-3-soft: #232b37;
+    --lv-4: #9cc2f0; --lv-4-soft: #1d2d44;
+    --lv-5: #a3afbd; --lv-5-soft: #262e3a;
+    --ok: #8fd0a4; --ok-soft: #1c3326;
+    --warn: #e2b34a; --warn-soft: #3a3016;
+    --bad: #ff8a85; --bad-soft: #3d1f1f;
+    --v-1: #7fb0ea; --v-2: #ff8a85; --v-3: #c6cfdb;
+    --hl: #ff6b66;
+  }
+}
+
+body { font-size: 17px; line-height: 1.6; font-feature-settings: "cv11", "ss03"; }
+h1, h2, h3 { font-weight: 700; letter-spacing: -0.015em; line-height: 1.2; }
+h1 { font-weight: 800; letter-spacing: -0.025em; }
+h2 { border-top: 0; padding-top: .2rem; }
+h2::before { content: ""; display: block; width: 28px; height: 4px; background: var(--bbz-rot); margin-bottom: .55rem; border-radius: 1px; }
+.brand { font-weight: 700; letter-spacing: -0.01em; }
+.topbar { border-bottom: 3px solid var(--bbz-blau); }
+.brand .logo { border-radius: 2px; background: var(--bbz-rot); color: #fff; }
+.lvl.basis { background: #2b5a96; }
+.lvl.plus { background: #26303c; }
+.lvl.kreativ { background: #c8221f; }
+.task.basis { border-left-color: #2b5a96; }
+.task.plus { border-left-color: #26303c; }
+.task.kreativ { border-left-color: #c8221f; }
+button, .btn { font-family: var(--font); }
+@media (prefers-color-scheme: dark) {
+  .topbar { border-bottom-color: var(--accent); }
+  .lvl.basis { background: #3a75ba; }
+  .lvl.plus { background: #4a5668; }
+}
+
+/* Buttons in BBZ-Blau, Stufenkarten ohne zusätzlichen roten Balken */
+.btn { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+.btn:hover { background: var(--bbz-blau-dunkel); border-color: var(--bbz-blau-dunkel); }
+.btn.secondary { background: transparent; color: var(--accent); }
+.btn.secondary:hover { background: var(--accent-soft); }
+.btn.is-done { background: var(--ok); border-color: var(--ok); color: #fff; }
+.app-switch button[aria-pressed="true"] { background: var(--accent); color: #fff; }
+.level-card h2::before { display: none; }
+@media (prefers-color-scheme: dark) {
+  .btn { color: #0b0e12; }
+  .btn:hover { background: #a9c8f2; border-color: #a9c8f2; }
+  .btn.secondary { color: var(--accent); }
+  .btn.is-done { color: #0b0e12; }
+  .app-switch button[aria-pressed="true"] { color: #0b0e12; }
+}
