@@ -23,6 +23,7 @@ nach der Freigabe nicht mehr: Daran hängen der Fortschritt der Schüler:innen u
 ```yaml
 titel: Lernpfad Präsentieren            # Pflicht; erscheint oben links und als Moodle-Kursname
 kurzname: praesentieren                 # Pflicht; a-z, 0-9, -; Dateinamen und Speicherschlüssel
+design: bbz                             # optional: BBZ-Design (Farben des BBZ-Logos, Schrift Inter). Ohne Angabe: das bisherige Design
 ueberschrift: Präsentieren mit PowerPoint & OnlyOffice   # große Überschrift der Übersicht
 untertitel: Du lernst … Schritt für Schritt.             # Satz unter der Überschrift (auch Moodle-Kursbeschreibung)
 badges: [PowerPoint 365, OnlyOffice, 3 Stufen · ca. 12 Std.]

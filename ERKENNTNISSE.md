@@ -137,6 +137,12 @@ Siehe `referenzen/moodle-bbz.md`. Kurz:
 - **Test:** 15 Fragen, 20 Punkte: acht Rechenfragen mit Beleg (zwei davon mit zwei Feldern), Beurteilungen, Zuordnungen, Formelauswahl, eine offene Frage. Zuordnung mit mehreren Elementen kann 2 Punkte tragen.
 - **Prüfungen:** `buchungspruefung.py` meldet „0 Buchungssätze“, das ist hier richtig. `selbsttest.py` löst alle Rechenaufgaben.
 
+### BBZ-Design (10.12.2026)
+- **Neue Option `design: bbz` in der kurs.yaml:** `vorlage/assets/css/design-bbz.css` überschreibt nur Farb- und Schriftvariablen aus `style.css`. Farben aus dem BBZ-Logo (Blau #3A75BA, Rot #E52927, Schwarz), Schrift Inter (variabel, lokal eingebunden, SIL OFL). Ohne Angabe bleibt das bisherige Design. Andere Pfade (Absatz, Beschaffung, Umsatzsteuer) sind unverändert.
+- **Kontrast:** Links und Buttons nutzen ein etwas dunkleres Blau (#2F65A8), damit weiße Schrift gut lesbar bleibt. Das Logo-Rot dient nur als Akzent (kleine Balken, Logo-Quadrat), Fehlerfarbe ist ein dunkleres Rot. Dunkelmodus hat eigene hellere Farben.
+- **Lernpakete:** `lernpakete.py` nimmt das Design-CSS und die Schrift Inter nur auf, wenn die Seiten es einbinden.
+- **Hilfsblätter (DOCX)** bekamen dieselben Farben, aber weiter die Schrift Arial: Inter ist auf Schulrechnern nicht sicher installiert.
+
 ## 8 Offene Punkte (Stand 15.11.2026, bitte zu Beginn eines neuen Themas die Lehrkraft danach fragen)
 
 - **Moodle-Testkurs:** Die Lehrkraft hat die Sicherungen des Absatz-Pfads im Testkurs eingespielt. Das Ergebnis ist hier noch nicht festgehalten. Ungetestet am BBZ waren: Textfelder als Trenner in der Kurssicherung, Modus `direkt`, die kleine Test-Sicherung (`<test-id>_moodle4.mbz`) und das Duplizieren von Lernpaketen. **Nachfragen und die Antwort hier eintragen.**

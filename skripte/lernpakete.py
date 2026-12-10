@@ -37,11 +37,15 @@ def lokale_verweise(text):
 def einsammeln(web, seiten):
     """Alle lokalen Dateien, die die Seiten (und das CSS) brauchen."""
     dateien = set(seiten) | set(IMMER)
+    if (web / "assets/css/design-bbz.css").is_file() and any("design-bbz.css" in (web / s).read_text(encoding="utf-8") for s in seiten):
+        dateien.add("assets/css/design-bbz.css")
     for s in seiten:
         for ref in lokale_verweise((web / s).read_text(encoding="utf-8")):
             if not ref.endswith(".html") and (web / ref).is_file():
                 dateien.add(ref)
-    for css in ("assets/css/style.css", "assets/css/kurs.css"):
+    for css in ("assets/css/style.css", "assets/css/kurs.css", "assets/css/design-bbz.css"):
+        if css not in dateien and not css.endswith(("style.css", "kurs.css")):
+            continue   # das Design-CSS (und seine Schrift Inter) nur, wenn eine Seite es einbindet
         for ref in CSS_URL_RE.findall((web / css).read_text(encoding="utf-8")):
             p = (web / "assets/css" / ref).resolve()
             if p.is_file():
