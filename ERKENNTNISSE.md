@@ -130,6 +130,13 @@ Siehe `referenzen/moodle-bbz.md`. Kurz:
 - **SVG in Seiten** (inline im Markdown ohne Leerzeilen) funktioniert, auch im Handy-Layout. Beschriftungen im Ellipsenradius halten (Texte kürzen).
 - **Moodle:** Der Pfad wurde noch nicht im Testkurs getestet. Der Modus `direkt` mit Trennbeschriftungen (aus dem Absatz-Pfad) ist weiter ungeprüft.
 
+### Zweiter Pfad zum selben Thema ohne Buchungssätze (10.12.2026)
+- **Zusätzlicher Pfad statt Ersatz:** Die Lehrkraft wollte einen weiteren Pfad neben dem freigegebenen. Er liegt als Ordner `verstehen/` im selben Repository (ein neues Repository konnte die Arbeitsumgebung nicht anlegen). Der erste Pfad bleibt unverändert.
+- **Vorgehen:** Ordner kopieren, jede Buchungsaufgabe ersetzen: `buchung` wird `rechnen` (Beträge, Überweisungsbetrag, Buchwert), `konten` wird `zuordnung` („Erfolgsrechnung oder Bilanz?“), Kontonummern und Kontenübersicht entfallen. Ein Wirkungsschritt („Was steigt, sinkt, bleibt gleich?“) ersetzt den Buchungssatz in der Förderstufe.
+- **Gegenstand enger als erwartet:** „Alles, aber ohne Buchungssätze“ hieß dann doch ohne Modul U4 (Verkauf, digitale Wirtschaftsgüter). Nachfragen, was „alles“ umfasst, bevor die Gliederung steht.
+- **Test:** 15 Fragen, 20 Punkte: acht Rechenfragen mit Beleg (zwei davon mit zwei Feldern), Beurteilungen, Zuordnungen, Formelauswahl, eine offene Frage. Zuordnung mit mehreren Elementen kann 2 Punkte tragen.
+- **Prüfungen:** `buchungspruefung.py` meldet „0 Buchungssätze“, das ist hier richtig. `selbsttest.py` löst alle Rechenaufgaben.
+
 ## 8 Offene Punkte (Stand 15.11.2026, bitte zu Beginn eines neuen Themas die Lehrkraft danach fragen)
 
 - **Moodle-Testkurs:** Die Lehrkraft hat die Sicherungen des Absatz-Pfads im Testkurs eingespielt. Das Ergebnis ist hier noch nicht festgehalten. Ungetestet am BBZ waren: Textfelder als Trenner in der Kurssicherung, Modus `direkt`, die kleine Test-Sicherung (`<test-id>_moodle4.mbz`) und das Duplizieren von Lernpaketen. **Nachfragen und die Antwort hier eintragen.**
