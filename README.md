@@ -1,5 +1,7 @@
 # Fibu-Baukasten
 
+> **Hinweis: Dieser Baukasten wird nicht weiter gepflegt.** Die Weiterentwicklung findet im privaten Repo BBZ-Uebungsbaukasten statt (Skill `fibu-baukasten`). Die vorhandenen Fibu-Pfade bleiben unverändert nutzbar.
+
 Baukasten für **Übungs- und Überprüfungspfade zur Finanzbuchhaltung** (Industriekaufleute, BBZ Rendsburg-Eckernförde). Aus Markdown und YAML entstehen eine **Web-Version** und ein **Moodle-Kurs** (Moodle 4.5 mit Unterabschnitt-Plugin) mit Belegen, Buchungssätzen, Förderstufe und Abschlusstest. Fertige Beispiele: „Umsatzsteuer prüfen“, „Buchungen im Beschaffungsprozess“ und „Absatzprozesse buchen“ (Übersicht: `THEMEN.md`).
 
 Das Paket ist eigenständig. Es enthält die Werkzeuge des Lernpfad-Baukastens von Dennis (`dclausen01`, MIT) als eigene Kopie mit Erweiterungen, **ohne das Original zu verändern** (siehe `NOTICE.md`).
