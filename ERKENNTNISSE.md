@@ -118,7 +118,7 @@ Siehe `referenzen/moodle-bbz.md`. Kurz:
 - **Abschreibungskreislauf:** Erst gewünscht (Material von N. Böing, nboeing.de, eigene SVG-Grafik und Reihenfolge-Übung gebaut), dann von der Lehrkraft wieder herausgenommen: Er kommt später im Lernfeld Finanzierung. Gegenstand mit der Lehrkraft festlegen, bevor Zusatzwünsche gebaut werden. Die SVG-Idee und der Aufbau stehen in der Git-Historie des Anlagen-Pfads.
 
 ### Didaktik
-- **Eine degressive Aufgabe** mit Wechsel zur linearen Abschreibung ist als Einzelaufgabe möglich: Der Satz wird vorgegeben, so braucht es kein Gesetz. Die Regel bleibt „nicht bestätigt“.
+- **Eine degressive Aufgabe** mit Wechsel zur linearen Abschreibung ist als Einzelaufgabe möglich: Der Satz wird vorgegeben, so braucht es kein Gesetz. Die Regel blieb „nicht bestätigt“, deshalb hat die Lehrkraft die degressive Aufgabe später aus beiden Anlagen-Pfaden entfernen lassen. Ohne Lösung oder Gesetzestext lieber früh weglassen oder die Lehrkraft vor dem Bau fragen.
 - **Reihenfolge-Übung** (`typ: reihenfolge`) funktioniert in Modulen und im Test für Abläufe (im Anlagen-Pfad zuerst für den Abschreibungskreislauf gebaut, später entfernt).
 - **Direktabschreibung:** Die Technik-Frage (aufwands- oder bestandsorientiert) entfällt bei Anlagen.
 
