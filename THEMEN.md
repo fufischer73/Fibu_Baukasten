@@ -9,7 +9,7 @@ Diese Datei wird von `python3 skripte/themen.py --schreiben` erzeugt. Gepflegt w
 | Buchungen im Beschaffungsprozess | 5 | freigegeben (2026-11-09) | Fibu_Beschaffung | 21 | 0 | aufwands- und bestandsorientiert, Skonto, Gutschriften, Abschluss |
 | Absatzprozesse buchen | 5 | freigegeben (2026-11-15) | Absatz_Fibu | 7 | 0 | Förderstufe, Überprüfung, Abschlusstest, Nachschlagen, Hilfsblatt |
 | Anlagenwirtschaft: Abschreibungen und Anlagenverkauf | 5 | freigegeben (2026-11-15) | Anlagenwirtschaft_Fibu | 16 | 0 | Anschaffungskosten, lineare, Leistungs- und degressive Abschreibung, Anlagenverkauf, digitale Wirtschaftsgüter |
-| Anlagenwirtschaft verstehen (ohne Buchungssätze) | 5 | gebaut (2026-12-10) | Anlagenwirtschaft_Fibu (Ordner verstehen/) | 0 | 0 | zusätzlicher Pfad ohne Buchungssätze: Anschaffungskosten und Abschreibung, ohne Verkauf und digitale Wirtschaftsgüter |
+| Anlagenwirtschaft verstehen (ohne Buchungssätze) | 5 | freigegeben (2026-12-10) | Anlagenwirtschaft_Fibu (Ordner verstehen/) | 0 | 0 | zusätzlicher Pfad ohne Buchungssätze: Anschaffungskosten und Abschreibung, ohne Verkauf und digitale Wirtschaftsgüter |
 
 **Gesamt:** 50 bestätigte Buchungsmuster, 0 offene (Status „neu“).
 
